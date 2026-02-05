@@ -1,0 +1,99 @@
+h1{
+    text-align: center;
+}
+.HEAD{
+    margin-top: 0px;
+    width: 100;
+    height: 40px;
+    background-color: aqua;
+    font-style: italic;
+
+}
+h4{
+    text-align: center;
+    font-size: medium;
+}
+ul{
+    font-size: large;
+    text-align: center;
+}
+.monument-grid {
+  display: flex; 
+  gap: 50px;     
+  justify-content: center; 
+  flex-wrap: wrap; 
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px; 
+  width: 250px;       
+  text-align: center;
+  overflow: hidden;   
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+}
+
+.card-image {
+  width: 100%;
+  height: px;
+  object-fit: cover; 
+}
+.monument-list {
+  list-style: none; 
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.Banner{
+  background-color:  yellow;
+
+}
+body{
+  background-color: lavender;
+}
+h2{
+  text-align: center;
+}
+.form{
+  text-align: center;
+  height: 500px;
+  
+
+}
+.table-section {
+    padding: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.monument-table {
+    width: 100%;
+    border-collapse: collapse; /* Merges borders into one */
+    margin-top: 20px;
+    font-family: 'Lato', sans-serif;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.monument-table thead {
+    background-color: #b94e48; /* Matching your Terracotta theme */
+    color: white;
+}
+
+.monument-table th, .monument-table td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Zebra Striping: Makes it easier to read */
+.monument-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.monument-table tbody tr:hover {
+    background-color: #f1f1f1; 
+}
